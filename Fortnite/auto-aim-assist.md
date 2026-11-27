@@ -1,0 +1,20 @@
+﻿- Select **Battle Royale** or **Zero Build** in the lobby first (so Fortnite doesn't hide these menus), then apply these paths:
+- **Settings > Controller Options (Gamepad icon) > Sensitivity >**
+  - Use Advanced Options > Set to On
+  - Aim Assist Strength > Set to 100%
+  - Look Input Curve > Set to Linear *(or Exponential for long-range)*
+  - Look Dampening Time > Set to 0.00s
+- **Settings > Controller Options > Advanced - Look Sensitivity >**
+  - Look Horizontal / Vertical Speed > Set to 42%
+  - Turning Horizontal / Vertical Boost > Set to 0%
+- **Settings > Controller Options > Advanced - Aim Down Sights (ADS) Sensitivity >**
+  - ADS Look Horizontal / Vertical Speed > Set to 10%
+  - ADS Turning Boosts > Set to 0%
+- **Settings > Controller Options > Controller Deadzone >**
+  - Left / Right Stick Deadzone > Set to 5% – 8%
+- **Settings > Controller Options > Input >**
+  - Vibration > Set to Off
+- **Settings > Touch and Motion (Hand icon) > Gyro Aiming >**
+  - Gyro Aiming > Set to Off
+- **Settings > Mouse and Keyboard (Arrows/Mouse icon) > Miscellaneous >**
+  - Lock Input Method as Mouse > Set to Off
