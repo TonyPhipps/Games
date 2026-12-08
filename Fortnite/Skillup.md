@@ -7,7 +7,7 @@
 
 
 
-# Fights
+# Mid-Long Range Fights
 - Right-shoulder peek reduces your exposure due to offset crosshair. Mind the red X.
 - Strafe when peeking to minimize exposure
 - Try to force opponent to left-hand peek
@@ -17,7 +17,13 @@
 - When jump peeking, aim at feet so the jump moves your crosshair up the body to the head
 - Pressure when you get good damage on enemies (100+ damage total)
 - When pushing, reload while moving
-- Shotgun swap to a spray weapon after the shot to avoid downtime
+
+
+# Close-Range Fights
+- Peek around corners before going out, and mind your cursor placement before going out
+- Move a lot (jump, slide, slide-jump-slide, crouch repeating)
+- Shotgun swap to a spray weapon after the shot to avoid downtime 
 - Hip-fire when close (when aiming movement and tracking are both slower)
-
-
+- Right-shoulder peek reduces your exposure due to offset crosshair. Mind the red X.
+- Strafe when peeking to minimize exposure
+- 
