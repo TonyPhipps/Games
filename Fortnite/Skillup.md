@@ -1,29 +1,25 @@
-# General / Prep
-- Keep crosshair where you expect enemy bodies (also avoid pointing downward)
-- Use faster healing items, stay on top of items in general
-- Practice fighting to get rid of fight-panic/stress
-- Shinobi Zero Build Training Map - 4472-5388-8581
-- Have advantage before starting fights, especially cover, height advantage, right shoulder peek or head-only advantage (looking over cover)
+# Fortnite Zero Build Guide
 
+## 1. Universal Fundamentals (Apply at All Ranges)
+* **Crosshair & Camera Discipline:** Keep your crosshair at upper-chest/head height where enemies will appear—never aimed at the ground. Pre-aim corners *before* stepping out.
+* **Right-Hand Peek & Red X:** Always peek from the right side of cover so your camera sees the enemy before your hitbox is exposed. Watch for the red X on your reticle so you don't shoot your own cover.
+* **Fight Advantage:** Only start a fair fight if you have at least one advantage: hard cover, height, a right-hand peek, or a first-shot beam.
+* **Movement Chaining:** Never stand still or predictable-crouch-spam. Chain **sprint → slide → jump → slide** to maintain momentum and conserve stamina, and use **mantling/hurdling** to take unexpected vertical angles.
+* **Perspective Check:** Remember that third-person camera peeking around walls only works in third-person view; if using the first-person toggle, you must jiggle-peek with strafes instead of camera-angling.
 
+## 2. Loadout, Prep & Rotations
+* **Balanced Slot Discipline:** Carry a close-range burst weapon (shotgun), a mid/long-range beam weapon (AR/DMR), **at least one mobility item** (Shockwaves, dashes, etc.), and fast heals. Mobility is mandatory in Zero Build—it is both your escape button and your push tool.
+* **Overshield & Healing Priority:** Never re-peek a losing angle when your own shields are broken. Dip behind cover, let your rechargeable Overshield and fast heals tick, and re-engage from a *different* angle.
+* **Cover-to-Cover Rotations:** Before leaving your current rock, tree, or building, identify the exact next piece of hard cover you are sprinting to. Rotate early along the dead side (thin edge) of the storm to avoid getting pinched.
+* **Warmup Routine:** Run 10–15 minutes of **Shinobi Zero Build Aim Training (`4472-5388-8581`)** to build muscle memory, then play Zero Build 1v1s or Reload to eliminate fight-panic.
 
-# Mid-Long Range Fights
-- Right-shoulder peek reduces your exposure due to offset crosshair. Mind the red X.
-- Strafe when peeking to minimize exposure
-- Try to force opponent to left-hand peek
-- Move a lot (jump, slide, slide-jump-slide, crouch repeating)
-- head-glitch or Jump-shot over slopes/buildings, etc. while changing your position so you don't get popped
-- Peek around corners before going out, and mind your cursor placement before going out
-- When jump peeking, aim at feet so the jump moves your crosshair up the body to the head
-- Pressure when you get good damage on enemies (100+ damage total)
-- When pushing, reload while moving
+## 3. Mid-to-Long Range Fights
+* **Strafe & Reset:** Strafe-peek to take quick bursts, then immediately un-peek. Never re-peek the exact same spot twice against a sniper or DMR.
+* **Head-Glitching & Jump-Peeking:** Use slopes, roofs, and ridges so only your head is visible. When jump-peeking over cover, aim slightly low so your jump arc carries your crosshair onto their upper body/head.
+* **Force Left-Hand Peeks:** Rotate wide around cover to force opponents into awkward left-hand peeks where they have to expose their entire body to shoot you.
+* **The 100+ Damage Rule:** Once you crack shields or deal 100+ damage, immediately pressure—either by closing distance with mobility or suppressing their cover so they cannot heal. Reload *while* pushing behind cover, never out in the open.
 
-
-# Close-Range Fights
-- Peek around corners before going out, and mind your cursor placement before going out
-- Move a lot (jump, slide, slide-jump-slide, crouch repeating)
-- Shotgun swap to a spray weapon after the shot to avoid downtime 
-- Hip-fire when close (when aiming movement and tracking are both slower)
-- Right-shoulder peek reduces your exposure due to offset crosshair. Mind the red X.
-- Strafe when peeking to minimize exposure
-- 
+## 4. Close-Range Fights
+* **Shotgun-to-Spray Swap:** Open with a high-damage shotgun shot, then immediately swap to an SMG or fast-firing AR to finish the elimination without waiting for the shotgun's rechamber cooldown.
+* **Hip-Fire & Tracking:** Inside box/room distance, hip-fire instead of ADSing - ADSing slows your strafe speed and makes it harder to track fast sliding/jumping targets.
+* **Break Camera Angles:** Instead of jumping straight up and down (which creates a predictable arc), slide past the enemy's hip, mantle onto a nearby ledge, or use a quick sprint-jump laterally to force them to whip their camera 180 degrees.
