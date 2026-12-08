@@ -4,7 +4,7 @@
 * **Crosshair & Camera Discipline:** Keep your crosshair at upper-chest/head height where enemies will appear—never aimed at the ground. Pre-aim corners *before* stepping out.
 * **Right-Hand Peek & Red X:** Always peek from the right side of cover so your camera sees the enemy before your hitbox is exposed. Watch for the red X on your reticle so you don't shoot your own cover.
 * **Fight Advantage:** Only start a fair fight if you have at least one advantage: hard cover, height, a right-hand peek, or a first-shot beam.
-* **Movement Chaining:** Never stand still or predictable-crouch-spam. Chain **sprint → slide → jump → slide** to maintain momentum and conserve stamina, and use **mantling/hurdling** to take unexpected vertical angles.
+* **Movement Chaining:** Never stand still, jump over and over, or predictable-crouch-spam.
 * **Perspective Check:** Remember that third-person camera peeking around walls only works in third-person view; if using the first-person toggle, you must jiggle-peek with strafes instead of camera-angling.
 
 ## 2. Loadout, Prep & Rotations
@@ -22,4 +22,4 @@
 ## 4. Close-Range Fights
 * **Shotgun-to-Spray Swap:** Open with a high-damage shotgun shot, then immediately swap to an SMG or fast-firing AR to finish the elimination without waiting for the shotgun's rechamber cooldown.
 * **Hip-Fire & Tracking:** Inside box/room distance, hip-fire instead of ADSing - ADSing slows your strafe speed and makes it harder to track fast sliding/jumping targets.
-* **Break Camera Angles:** Instead of jumping straight up and down (which creates a predictable arc), slide past the enemy's hip, mantle onto a nearby ledge, or use a quick sprint-jump laterally to force them to whip their camera 180 degrees.
+* **Break Camera Angles:** Instead of jumping straight up and down (which creates a predictable arc), slide past the enemy's hip, mantle onto a nearby ledge, or use a quick sprint-jump laterally to force them to whip their camera 180 degrees. Try to do damage right after the camera break.
