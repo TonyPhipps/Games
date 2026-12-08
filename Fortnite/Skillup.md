@@ -7,12 +7,11 @@
 - **Fight Advantage:** Only start a fair fight if you have at least one advantage: hard cover, height, a right-hand peek, or a first-shot beam.
 - **Movement Chaining:** Never stand still, jump over and over, or predictable-crouch-spam.
 - **Perspective Check:** Remember that third-person camera peeking around walls only works in third-person view; if using the first-person toggle, you must jiggle-peek with strafes instead of camera-angling.
-- When changing positions (rotations), use the environment to block line-of-sight.
-- Use utility items in nearly every fight.
 
 
 ## 2. Loadout, Prep & Rotations
 - **Balanced Slot Discipline:** Carry a close-range burst weapon (shotgun), a mid/long-range beam weapon (AR/DMR), **at least one mobility item** (Shockwaves, dashes, etc.), and fast heals. Mobility is mandatory in Zero Build—it is both your escape button and your push tool.
+- Use mobility items in nearly every fight.
 - **Overshield & Healing Priority:** Never re-peek a losing angle when your own shields are broken. Dip behind cover, let your rechargeable Overshield and fast heals tick, and re-engage from a *different* angle.
 - **Cover-to-Cover Rotations:** Before leaving your current rock, tree, or building, identify the exact next piece of hard cover you are sprinting to. Rotate early along the dead side (thin edge) of the storm to avoid getting pinched.
 - **Warmup Routine:** Run 10–15 minutes of **Shinobi Zero Build Aim Training (`4472-5388-8581`)** to build muscle memory, then play Zero Build 1v1s or Reload to eliminate fight-panic.
