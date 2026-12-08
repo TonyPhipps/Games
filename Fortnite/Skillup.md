@@ -29,3 +29,11 @@
 - **Hip-Fire & Tracking:** Inside box/room distance, hip-fire instead of ADSing - ADSing slows your strafe speed and makes it harder to track fast sliding/jumping targets.
 - **Break Camera Angles:** Instead of jumping straight up and down (which creates a predictable arc), slide past the enemy's hip, mantle onto a nearby ledge, or use a quick sprint-jump laterally to force them to whip their camera 180 degrees. Try to do damage right after the camera break.
 - Slide-shot around corners when viable.
+
+## 5. End-Game
+- Rotate early (get to safe storm circle) and establish a position before the chaos begins. Watch for the next one and move as soon as it appears.
+- Avoid unnecessary damage, use cover better.
+- Carry a bunker for cover.
+- If you can, take down trees with shooting or axing to free up your shooting gallery.
+- If in a group, rotate, arrive, and fight together.
+- Let the others kill each other first. The second-to-last fight is a trap. Let others widdle down health, then be the third-party before they heal.
