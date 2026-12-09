@@ -1,4 +1,5 @@
-﻿- Select **Battle Royale** or **Zero Build** in the lobby first (so Fortnite doesn't hide these menus), then apply these paths:
+# Best Aim Assist Settings (for controllers)
+- Select **Battle Royale** or **Zero Build** in the lobby first (so Fortnite doesn't hide these menus), then apply these paths:
 - **Settings > Controller Options (Gamepad icon) > Sensitivity >**
   - Use Advanced Options > Set to On
   - Aim Assist Strength > Set to 100%
