@@ -16,7 +16,9 @@
   - A fast heal/shield (splashables for teams)
   - A utility item (port-a-bunker, etc.)
 - **Cover-to-Cover Rotations:** Before leaving your current rock, tree, or building, identify the exact next piece of hard cover you are sprinting to. Rotate early along the dead side (thin edge) of the storm to avoid getting pinched.
-- **Warmup Routine:** Run 10–15 minutes of **Shinobi Zero Build Aim Training (`4472-5388-8581`)** to build muscle memory, then play Zero Build 1v1s or Reload to eliminate fight-panic.
+- **Warmup Routine:** Run 10–15 minutes of training to build muscle memory, then play Zero Build 1v1s or Reload to eliminate fight-panic.
+  - **Shinobi Zero Build Aim Training (`4472-5388-8581`)**
+  - Understand the current seasons guns, utility, heal, and mobility items well.
 
 
 ## 3. Mid-to-Long Range Fights
