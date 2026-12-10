@@ -1,26 +1,29 @@
 # Fortnite Zero Build Guide
 
 ## 1. Universal Fundamentals (Apply at All Ranges)
-- Damage up-time is more important than fancy movement. Always be damaging them.
+- Damage up-time is more important than fancy movement. Always push for damage output to maintain pressure.
 - **Crosshair & Camera Discipline:** Keep your crosshair at upper-chest/head height where enemies will appear—never aimed at the ground. Pre-aim corners *before* stepping out.
 - **Right-Hand Peek & Red X:** Always peek from the right side of cover so your camera sees the enemy before your hitbox is exposed. Watch for the red X on your reticle so you don't shoot your own cover.
 - **Fight Advantage:** Only start a fair fight if you have at least one advantage: hard cover, height, a right-hand peek, or a first-shot beam.
-- **Movement Chaining:** Never stand still, jump over and over, or predictable-crouch-spam.
-- **Perspective Check:** Remember that third-person camera peeking around walls only works in third-person view; if using the first-person toggle, you must jiggle-peek with strafes instead of camera-angling.
+- **Movement Chaining:** Never stand still (but don't jump over and over, don't predictable-crouch-spam). Slide left and right, bunny-hop. Break cameras.
 
 
 ## 2. Loadout, Prep & Rotations
-- **Balanced Slot Discipline:** Carry a close-range burst weapon (shotgun), a mid/long-range beam weapon (AR/DMR), **at least one mobility item** (Shockwaves, dashes, etc.), and fast heals. Mobility is mandatory in Zero Build—it is both your escape button and your push tool.
-- Use mobility items in nearly every fight.
-- **Overshield & Healing Priority:** Never re-peek a losing angle when your own shields are broken. Dip behind cover, let your rechargeable Overshield and fast heals tick, and re-engage from a *different* angle.
+- **Balanced Slot Discipline:**
+  - A close-range burst weapon (Shotgun/SMG)
+  - A mid/long-range beam weapon (AR/DMR)
+  - At least one mobility item (shockwaves, dashes, crash pad, etc.)
+  - A fast heal/shield (splashables for teams)
+  - A utility item (port-a-bunker, etc.)
 - **Cover-to-Cover Rotations:** Before leaving your current rock, tree, or building, identify the exact next piece of hard cover you are sprinting to. Rotate early along the dead side (thin edge) of the storm to avoid getting pinched.
 - **Warmup Routine:** Run 10–15 minutes of **Shinobi Zero Build Aim Training (`4472-5388-8581`)** to build muscle memory, then play Zero Build 1v1s or Reload to eliminate fight-panic.
 
 
 ## 3. Mid-to-Long Range Fights
-- **Strafe & Reset:** Strafe-peek to take quick bursts, then immediately un-peek. Never re-peek the exact same spot twice against a sniper or DMR.
-- **Head-Glitching & Jump-Peeking:** Use slopes, roofs, and ridges so only your head is visible. When jump-peeking over cover, aim slightly low so your jump arc carries your crosshair onto their upper body/head.
+- **Right-Side Peek:** Strafe-peek to take quick bursts, then immediately un-peek. Never re-peek the exact same spot twice against a sniper or DMR.
 - **Force Left-Hand Peeks:** Rotate wide around cover to force opponents into awkward left-hand peeks where they have to expose their entire body to shoot you.
+- **Head-Glitching & Jump-Peeking:** Use slopes, roofs, and ridges so only your head is visible. When jump-peeking over cover, aim slightly low so your jump arc carries your crosshair onto their upper body/head.
+- **Overshield & Healing Priority:** Never re-peek a losing angle when your own shields are broken. Dip behind cover, let your rechargeable Overshield and fast heals tick, and re-engage from a *different* angle.
 - **The 100+ Damage Rule:** Once you crack shields or deal 100+ damage, immediately pressure—either by closing distance with mobility or suppressing their cover so they cannot heal. Reload *while* pushing behind cover, never out in the open.
 
 
@@ -30,10 +33,12 @@
 - **Break Camera Angles:** Instead of jumping straight up and down (which creates a predictable arc), slide past the enemy's hip, mantle onto a nearby ledge, or use a quick sprint-jump laterally to force them to whip their camera 180 degrees. Try to do damage right after the camera break.
 - Slide-shot around corners when viable.
 
+
 ## 5. End-Game
+- Let the others kill each other first. The second-to-last fight is a trap. Let others widdle down health, then be the third-party before they heal.
 - Rotate early (get to safe storm circle) and establish a position before the chaos begins. Watch for the next one and move as soon as it appears.
 - Avoid unnecessary damage, use cover better.
-- Carry a bunker for cover.
+- Port-a-Bunker increase in value for cover.
 - If you can, take down trees with shooting or axing to free up your shooting gallery.
 - If in a group, rotate, arrive, and fight together.
-- Let the others kill each other first. The second-to-last fight is a trap. Let others widdle down health, then be the third-party before they heal.
+
